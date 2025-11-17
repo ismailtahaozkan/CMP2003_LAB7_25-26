@@ -1,7 +1,7 @@
-# 📘 CMP2003 – Lab 05
+# 📘 CMP2003 – Lab 07
 ## Stacks (Linked List Implementation) & Infix-to-Postfix Conversion
 
-Welcome to **Lab 05** of CMP2003 – Data Structures.  
+Welcome to **Lab 07** of CMP2003 – Data Structures.  
 In this lab, you will implement a **linked-list stack** and use it to convert mathematical expressions from **infix notation** to **postfix notation**.
 
 ---
